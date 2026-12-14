@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vivek Yadav | Personal Website</title>
+<meta name="claude:search" content="Personal website of Vivek Yadav, a Mechanical Engineering (Production) diploma student in Ghaziabad. It has an introduction, skills and contact links. The look is deep indigo with a marigold accent, in light and dark modes. It works as a simple student portfolio or about-me page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400&family=Mukta:wght@400;600&display=swap">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#F6F7FB; --ink:#1B1F3B; --muted:#555A78; --line:#D9DCEB; --accent:#E3A008; --accent-ink:#1B1F3B; --surface:#FFFFFF;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#12142B; --ink:#EEF0FA; --muted:#A5AAC8; --line:#2C3057; --accent:#F2B632; --accent-ink:#12142B; --surface:#1A1D3B;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12142B; --ink:#EEF0FA; --muted:#A5AAC8; --line:#2C3057; --accent:#F2B632; --accent-ink:#12142B; --surface:#1A1D3B;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Mukta",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.125rem;line-height:1.7}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+h1,h2{font-family:"Fraunces",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.2;margin:0}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none;font-size:1rem}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{padding:3.5rem 0 3rem;display:flex;gap:1.75rem;align-items:center;flex-wrap:wrap}
+.photo{width:7.5rem;height:7.5rem;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-family:"Fraunces",Georgia,serif;font-size:2.75rem;flex:none}
+.hero h1{font-size:clamp(2rem,6.5vw,3.25rem)}
+.tag{color:var(--muted);margin:.5rem 0 1.5rem;max-width:32rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.6rem 1.25rem;border-radius:.5rem;text-decoration:none;font-weight:600;font-size:1rem;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.75rem;margin-bottom:1rem}
+p{margin:0 0 1rem;max-width:40rem}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.skills li{padding:.25rem .9rem;border:1px solid var(--line);border-radius:2rem;background:var(--surface);font-size:1rem}
+.contact{list-style:none;padding:0;margin:0}
+.contact li{margin-bottom:.4rem}
+.contact a{color:var(--ink);text-underline-offset:4px}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="wrap" id="home">
+  <nav aria-label="Main menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <div class="photo" aria-hidden="true">VY</div>
+    <div>
+      <h1>Hi, I’m Vivek Yadav</h1>
+      <p class="tag">I’m a Mechanical Engineering (Production) diploma student at Aadhunik Group of Institutions, Ghaziabad.</p>
+      <div class="btns">
+        <a class="btn main" href="#contact">Contact me</a>
+        <a class="btn" href="#about">About me</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I’m Vivek Yadav, and I’m pursuing a diploma in Mechanical Engineering (Production) at Aadhunik Group of Institutions, Ghaziabad.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>SolidWorks</li><li>MS Office</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact me</h2>
+    <p>Write to me about work or just to say hello.</p>
+    <ul class="contact">
+      <li>Email: <a href="mailto:vy0286159@gmail.com">vy0286159@gmail.com</a></li>
+      <li>Instagram: <a href="https://www.instagram.com/stare.xzzy_143_60/" target="_blank" rel="noopener">@stare.xzzy_143_60</a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Vivek Yadav</footer>
+</div>
+</body>
+</html>
